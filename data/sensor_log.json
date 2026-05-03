@@ -1,0 +1,542 @@
+[
+  {
+    "irrigation": 1,
+    "label": "YES \u2014 Irrigation Needed",
+    "confidence": 75.0,
+    "timestamp": "2026-04-27 01:54:51",
+    "sensor_data": {
+      "temperature": 30.0,
+      "humidity": 40.0,
+      "rainfall": 0.0,
+      "soil_moisture": 15.0
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 89.9,
+    "timestamp": "2026-04-27 01:55:13",
+    "sensor_data": {
+      "temperature": 22.0,
+      "humidity": 80.0,
+      "rainfall": 5.0,
+      "soil_moisture": 35.0
+    }
+  },
+  {
+    "irrigation": 1,
+    "label": "YES \u2014 Irrigation Needed",
+    "confidence": 90.5,
+    "timestamp": "2026-04-27 01:55:13",
+    "sensor_data": {
+      "temperature": 28.0,
+      "humidity": 55.0,
+      "rainfall": 0.0,
+      "soil_moisture": 12.0
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 89.5,
+    "timestamp": "2026-04-27 01:55:13",
+    "sensor_data": {
+      "temperature": 18.0,
+      "humidity": 75.0,
+      "rainfall": 15.0,
+      "soil_moisture": 40.0
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 82.2,
+    "timestamp": "2026-04-27 03:29:45",
+    "sensor_data": {
+      "temperature": 33.5,
+      "humidity": 68.0,
+      "rainfall": 1.9,
+      "soil_moisture": 30.6
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 81.6,
+    "timestamp": "2026-04-27 03:29:51",
+    "sensor_data": {
+      "temperature": 21.6,
+      "humidity": 72.8,
+      "rainfall": 0.4,
+      "soil_moisture": 37.8
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 77.3,
+    "timestamp": "2026-04-27 03:29:57",
+    "sensor_data": {
+      "temperature": 30.4,
+      "humidity": 62.1,
+      "rainfall": 8.1,
+      "soil_moisture": 41.7
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 80.9,
+    "timestamp": "2026-04-27 03:30:03",
+    "sensor_data": {
+      "temperature": 29.7,
+      "humidity": 70.5,
+      "rainfall": 4.9,
+      "soil_moisture": 49.3
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 78.6,
+    "timestamp": "2026-04-27 03:30:10",
+    "sensor_data": {
+      "temperature": 32.7,
+      "humidity": 60.3,
+      "rainfall": 9.5,
+      "soil_moisture": 18.3
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 83.7,
+    "timestamp": "2026-04-27 03:30:16",
+    "sensor_data": {
+      "temperature": 28.8,
+      "humidity": 75.5,
+      "rainfall": 2.6,
+      "soil_moisture": 32.6
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 53.1,
+    "timestamp": "2026-04-27 03:30:22",
+    "sensor_data": {
+      "temperature": 29.7,
+      "humidity": 40.9,
+      "rainfall": 4.7,
+      "soil_moisture": 35.2
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 85.0,
+    "timestamp": "2026-04-27 03:30:28",
+    "sensor_data": {
+      "temperature": 29.8,
+      "humidity": 88.1,
+      "rainfall": 6.1,
+      "soil_moisture": 21.2
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 52.1,
+    "timestamp": "2026-04-27 03:30:34",
+    "sensor_data": {
+      "temperature": 30.8,
+      "humidity": 46.0,
+      "rainfall": 4.1,
+      "soil_moisture": 27.9
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 82.9,
+    "timestamp": "2026-04-27 03:30:40",
+    "sensor_data": {
+      "temperature": 30.3,
+      "humidity": 64.1,
+      "rainfall": 9.8,
+      "soil_moisture": 18.7
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 59.7,
+    "timestamp": "2026-04-27 03:30:47",
+    "sensor_data": {
+      "temperature": 29.9,
+      "humidity": 59.1,
+      "rainfall": 6.2,
+      "soil_moisture": 45.9
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 86.5,
+    "timestamp": "2026-04-27 03:30:53",
+    "sensor_data": {
+      "temperature": 26.7,
+      "humidity": 66.4,
+      "rainfall": 7.5,
+      "soil_moisture": 18.6
+    }
+  },
+  {
+    "irrigation": 1,
+    "label": "YES \u2014 Irrigation Needed",
+    "confidence": 83.2,
+    "timestamp": "2026-04-27 03:30:59",
+    "sensor_data": {
+      "temperature": 29.0,
+      "humidity": 48.9,
+      "rainfall": 0.2,
+      "soil_moisture": 17.2
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 79.8,
+    "timestamp": "2026-04-27 03:31:05",
+    "sensor_data": {
+      "temperature": 34.1,
+      "humidity": 74.1,
+      "rainfall": 7.1,
+      "soil_moisture": 49.8
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 90.1,
+    "timestamp": "2026-04-27 03:31:11",
+    "sensor_data": {
+      "temperature": 20.4,
+      "humidity": 70.0,
+      "rainfall": 5.6,
+      "soil_moisture": 34.9
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 54.8,
+    "timestamp": "2026-04-27 03:31:17",
+    "sensor_data": {
+      "temperature": 33.0,
+      "humidity": 43.5,
+      "rainfall": 9.1,
+      "soil_moisture": 38.8
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 52.2,
+    "timestamp": "2026-04-27 03:31:24",
+    "sensor_data": {
+      "temperature": 25.9,
+      "humidity": 52.3,
+      "rainfall": 5.2,
+      "soil_moisture": 21.9
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 86.0,
+    "timestamp": "2026-04-27 03:31:30",
+    "sensor_data": {
+      "temperature": 33.6,
+      "humidity": 83.2,
+      "rainfall": 4.6,
+      "soil_moisture": 23.2
+    }
+  },
+  {
+    "irrigation": 1,
+    "label": "YES \u2014 Irrigation Needed",
+    "confidence": 63.8,
+    "timestamp": "2026-04-27 03:31:36",
+    "sensor_data": {
+      "temperature": 33.9,
+      "humidity": 86.6,
+      "rainfall": 0.9,
+      "soil_moisture": 18.2
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 52.2,
+    "timestamp": "2026-04-27 03:31:42",
+    "sensor_data": {
+      "temperature": 30.0,
+      "humidity": 57.3,
+      "rainfall": 1.6,
+      "soil_moisture": 15.3
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 52.4,
+    "timestamp": "2026-04-27 03:31:49",
+    "sensor_data": {
+      "temperature": 25.0,
+      "humidity": 43.3,
+      "rainfall": 4.6,
+      "soil_moisture": 44.1
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 87.1,
+    "timestamp": "2026-04-27 03:31:55",
+    "sensor_data": {
+      "temperature": 25.4,
+      "humidity": 67.6,
+      "rainfall": 6.1,
+      "soil_moisture": 24.6
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 89.6,
+    "timestamp": "2026-04-27 03:32:01",
+    "sensor_data": {
+      "temperature": 24.0,
+      "humidity": 76.1,
+      "rainfall": 5.3,
+      "soil_moisture": 32.7
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 87.1,
+    "timestamp": "2026-04-27 03:32:07",
+    "sensor_data": {
+      "temperature": 31.1,
+      "humidity": 87.1,
+      "rainfall": 7.0,
+      "soil_moisture": 29.0
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 84.1,
+    "timestamp": "2026-04-27 03:32:13",
+    "sensor_data": {
+      "temperature": 33.5,
+      "humidity": 72.2,
+      "rainfall": 6.3,
+      "soil_moisture": 20.5
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 53.5,
+    "timestamp": "2026-04-27 03:32:19",
+    "sensor_data": {
+      "temperature": 34.6,
+      "humidity": 54.0,
+      "rainfall": 7.4,
+      "soil_moisture": 45.7
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 86.9,
+    "timestamp": "2026-04-27 03:32:25",
+    "sensor_data": {
+      "temperature": 21.5,
+      "humidity": 72.3,
+      "rainfall": 2.6,
+      "soil_moisture": 48.7
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 87.9,
+    "timestamp": "2026-04-27 03:32:32",
+    "sensor_data": {
+      "temperature": 27.0,
+      "humidity": 65.2,
+      "rainfall": 9.5,
+      "soil_moisture": 25.3
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 81.0,
+    "timestamp": "2026-04-27 03:32:38",
+    "sensor_data": {
+      "temperature": 29.2,
+      "humidity": 70.0,
+      "rainfall": 9.5,
+      "soil_moisture": 44.2
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 56.7,
+    "timestamp": "2026-04-27 03:32:44",
+    "sensor_data": {
+      "temperature": 29.7,
+      "humidity": 57.2,
+      "rainfall": 1.6,
+      "soil_moisture": 27.0
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 55.0,
+    "timestamp": "2026-04-27 03:32:50",
+    "sensor_data": {
+      "temperature": 29.2,
+      "humidity": 51.4,
+      "rainfall": 0.8,
+      "soil_moisture": 43.5
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 86.4,
+    "timestamp": "2026-04-27 03:32:56",
+    "sensor_data": {
+      "temperature": 24.3,
+      "humidity": 79.1,
+      "rainfall": 2.7,
+      "soil_moisture": 42.2
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 88.8,
+    "timestamp": "2026-04-27 03:33:02",
+    "sensor_data": {
+      "temperature": 26.7,
+      "humidity": 77.2,
+      "rainfall": 1.1,
+      "soil_moisture": 31.3
+    }
+  },
+  {
+    "irrigation": 1,
+    "label": "YES \u2014 Irrigation Needed",
+    "confidence": 71.1,
+    "timestamp": "2026-04-27 03:33:08",
+    "sensor_data": {
+      "temperature": 27.8,
+      "humidity": 64.2,
+      "rainfall": 0.8,
+      "soil_moisture": 16.3
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 81.6,
+    "timestamp": "2026-04-27 03:33:15",
+    "sensor_data": {
+      "temperature": 34.7,
+      "humidity": 78.0,
+      "rainfall": 1.8,
+      "soil_moisture": 21.7
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 51.8,
+    "timestamp": "2026-04-27 03:33:21",
+    "sensor_data": {
+      "temperature": 33.4,
+      "humidity": 49.0,
+      "rainfall": 3.6,
+      "soil_moisture": 43.1
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 86.6,
+    "timestamp": "2026-04-27 03:33:27",
+    "sensor_data": {
+      "temperature": 27.7,
+      "humidity": 86.8,
+      "rainfall": 4.5,
+      "soil_moisture": 20.5
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 91.5,
+    "timestamp": "2026-04-27 03:33:33",
+    "sensor_data": {
+      "temperature": 22.0,
+      "humidity": 81.1,
+      "rainfall": 9.0,
+      "soil_moisture": 32.7
+    }
+  },
+  {
+    "irrigation": 1,
+    "label": "YES \u2014 Irrigation Needed",
+    "confidence": 82.0,
+    "timestamp": "2026-04-27 04:30:09",
+    "sensor_data": {
+      "temperature": 26.1,
+      "humidity": 77.3,
+      "rainfall": 0.3,
+      "soil_moisture": 24.1
+    }
+  },
+  {
+    "irrigation": 0,
+    "label": "NO \u2014 Irrigation Not Needed",
+    "confidence": 51.5,
+    "timestamp": "2026-04-27 04:30:21",
+    "sensor_data": {
+      "temperature": 25.2,
+      "humidity": 43.9,
+      "rainfall": 5.6,
+      "soil_moisture": 16.8
+    }
+  },
+  {
+    "irrigation": 1,
+    "label": "YES \u2014 Irrigation Needed",
+    "confidence": 52.8,
+    "timestamp": "2026-04-27 04:30:59",
+    "sensor_data": {
+      "temperature": 22.0,
+      "humidity": 47.6,
+      "rainfall": 8.7,
+      "soil_moisture": 49.7
+    }
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "author": "Smart Agriculture Project",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": -80,
+      "left": 100,
+      "attrs": { "temperature": "25", "humidity": "65" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "soil",
+      "top": -80,
+      "left": 250,
+      "attrs": { "value": "50" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "rain",
+      "top": -80,
+      "left": 400,
+      "attrs": { "value": "10" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_green",
+      "top": 120,
+      "left": 250,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_red",
+      "top": 120,
+      "left": 300,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 160,
+      "left": 250,
+      "attrs": { "resistance": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 160,
+      "left": 300,
+      "attrs": { "resistance": "220" }
+    }
+  ],
+  "connections": [
+    ["esp:15",  "dht:SDA",       "green",  ["v:10"]],
+    ["esp:3V3", "dht:VCC",       "red",    ["v:5"]],
+    ["esp:GND.2", "dht:GND",     "black",  ["v:15"]],
+    ["esp:34",  "soil:SIG",      "orange", ["v:10"]],
+    ["esp:3V3", "soil:VCC",      "red",    ["v:5"]],
+    ["esp:GND.2", "soil:GND",    "black",  ["v:15"]],
+    ["esp:35",  "rain:SIG",      "blue",   ["v:10"]],
+    ["esp:3V3", "rain:VCC",      "red",    ["v:5"]],
+    ["esp:GND.2", "rain:GND",    "black",  ["v:15"]],
+    ["esp:2",   "led_green:A",   "green",  ["v:10"]],
+    ["led_green:C", "r1:1",      "black",  ["v:5"]],
+    ["r1:2",    "esp:GND.2",     "black",  ["v:5"]],
+    ["esp:4",   "led_red:A",     "red",    ["v:10"]],
+    ["led_red:C", "r2:1",        "black",  ["v:5"]],
+    ["r2:2",    "esp:GND.2",     "black",  ["v:5"]]
+  ]
+}
